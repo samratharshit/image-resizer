@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g2" x1="0" y1="64" x2="64" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#g2)"/>
+  <!-- Frame 2: larger arrow to simulate motion -->
+  <path d="M20 30V20H30" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M34 20H44V30" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M44 34V44H34" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M30 44H20V34" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M24 40L40 24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+</svg>

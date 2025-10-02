@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="256" height="256" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6366F1"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Rounded gradient card -->
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#g)" filter="url(#shadow)"/>
+
+  <!-- Crop corners -->
+  <path d="M18 28V18H28" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M36 18H46V28" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M46 36V46H36" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M28 46H18V36" stroke="white" stroke-width="3" stroke-linecap="round"/>
+
+  <!-- Diagonal resize arrow -->
+  <path d="M24 40L40 24" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <path d="M32 24H40V32" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

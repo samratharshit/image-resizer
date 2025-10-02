@@ -1,0 +1,87 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    @apply bg-gray-50;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary-600 hover:bg-primary-700 text-white px-6 py-3 rounded-lg font-semibold transition-all hover:shadow-lg transform hover:-translate-y-0.5;
+  }
+
+  .btn-secondary {
+    @apply bg-white hover:bg-gray-50 text-gray-700 px-6 py-3 rounded-lg font-semibold border border-gray-300 transition-all hover:shadow-md;
+  }
+
+  .ad-container {
+    @apply min-h-[90px] bg-gray-100 rounded-lg flex items-center justify-center text-gray-400;
+  }
+
+  /* React Image Crop styles */
+  .ReactCrop__crop-selection {
+    border: 2px solid #6366f1;
+    box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.5);
+  }
+
+  .ReactCrop__drag-handle::after {
+    background-color: #6366f1;
+  }
+
+  /* Circle/Elliptical selection styling for Circle Crop tab */
+  .circle-crop .ReactCrop__crop-selection {
+    border-radius: 9999px !important; /* circular/elliptical appearance */
+    outline: none;
+    border: 2px solid rgba(255,255,255,0.95);
+    box-shadow: 0 0 0 9999px rgba(0,0,0,0.55); /* dim outside area */
+  }
+
+  .circle-crop .ReactCrop__drag-handle::after {
+    border-radius: 9999px;
+  }
+
+  .circle-crop .ReactCrop__rule-of-thirds-v,
+  .circle-crop .ReactCrop__rule-of-thirds-h {
+    display: none; /* cleaner circular selection */
+  }
+
+  /* Transparent preview checkerboard */
+  .checkerboard {
+    background-image: linear-gradient(45deg, #e5e7eb 25%, transparent 25%),
+      linear-gradient(-45deg, #e5e7eb 25%, transparent 25%),
+      linear-gradient(45deg, transparent 75%, #e5e7eb 75%),
+      linear-gradient(-45deg, transparent 75%, #e5e7eb 75%);
+    background-size: 16px 16px;
+    background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
+  }
+
+  ::-webkit-scrollbar-track {
+    @apply bg-gray-100;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    @apply bg-gray-400 rounded-full;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    @apply bg-gray-500;
+  }
+}
+
+/* Loading spinner animation */
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin {
+  animation: spin 1s linear infinite;
+}
